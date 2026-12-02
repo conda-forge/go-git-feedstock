@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "5.19.2"
+  version: "5.19.4"
 
 package:
   name: go-git
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/go-git/go-git/archive/v${{ version }}.tar.gz
-  sha256: 6c4524af67065f3b28708c3a3aa0931c43aa17c0cddd5762a38717e1286e8ed8
+  sha256: 7d9a3f7250daa53c81e2630ad808738ee6f0a9a3039efa69159306c41e6fd6a1
 
 build:
   number: 0
